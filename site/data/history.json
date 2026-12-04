@@ -398,12 +398,12 @@
   {
     "date": "2026-12-03",
     "ticker": "SPY",
-    "spot": 738.5449829101562,
-    "call_wall": 740.0,
-    "put_wall": 740.0,
-    "max_pain": 740.0,
-    "gamma_flip": 738.0657493397465,
+    "spot": 739.1799926757812,
+    "call_wall": 700.0,
+    "put_wall": 789.0,
+    "max_pain": 810.0,
+    "gamma_flip": 700.0,
     "regime": "positive",
-    "total_net_gex": 1212195341.914864
+    "total_net_gex": -12392.687409696067
   }
 ]

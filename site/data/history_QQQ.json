@@ -398,12 +398,12 @@
   {
     "date": "2026-12-03",
     "ticker": "QQQ",
-    "spot": 671.3150024414062,
-    "call_wall": 670.0,
-    "put_wall": 670.0,
-    "max_pain": 670.0,
-    "gamma_flip": 667.9935999346915,
+    "spot": 672.1599731445312,
+    "call_wall": 836.0,
+    "put_wall": 763.0,
+    "max_pain": 781.0,
+    "gamma_flip": 626.9654463986151,
     "regime": "positive",
-    "total_net_gex": 2228353219.473307
+    "total_net_gex": 9533.231842374922
   }
 ]
