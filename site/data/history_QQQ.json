@@ -460,5 +460,16 @@
     "gamma_flip": 652.1614070370829,
     "regime": "negative",
     "total_net_gex": -6224308982.333238
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "QQQ",
+    "spot": 640.5700073242188,
+    "call_wall": 680.0,
+    "put_wall": 650.0,
+    "max_pain": 670.0,
+    "gamma_flip": 662.1701393667306,
+    "regime": "negative",
+    "total_net_gex": -4684517720.091083
   }
 ]
