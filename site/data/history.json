@@ -537,5 +537,16 @@
     "gamma_flip": 724.2798417722169,
     "regime": "positive",
     "total_net_gex": 9629884609.661003
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "SPY",
+    "spot": 740.22998046875,
+    "call_wall": 750.0,
+    "put_wall": 730.0,
+    "max_pain": 730.0,
+    "gamma_flip": 722.9018742850724,
+    "regime": "positive",
+    "total_net_gex": 10508049490.496868
   }
 ]
