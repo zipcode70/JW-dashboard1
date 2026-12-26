@@ -545,8 +545,8 @@
     "call_wall": 750.0,
     "put_wall": 730.0,
     "max_pain": 730.0,
-    "gamma_flip": 722.9018742850724,
+    "gamma_flip": 722.4593896872857,
     "regime": "positive",
-    "total_net_gex": 10508049490.496868
+    "total_net_gex": 10345889577.662294
   }
 ]
